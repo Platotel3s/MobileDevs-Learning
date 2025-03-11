@@ -1,3 +1,5 @@
+//Cara memulai project dan menjadikan objek konten di tengah
+
 import 'package:flutter/material.dart';
 
 void main() {
