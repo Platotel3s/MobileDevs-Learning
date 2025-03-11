@@ -2,7 +2,7 @@
 
 MobileDevs-1 adalah repository untuk menyimpan hasil pembelajaran dan pengembangan aplikasi mobile menggunakan Flutter. Repository ini akan menjadi tempat saya belajar flutter 
 
-## 📌 Struktur Proyek
+## 📌 Struktur Proyek 📁
 ```
 MobileDevs-1/
 ├── pertemuan1/
@@ -12,7 +12,7 @@ MobileDevs-1/
 └── README.md
 ```
 
-## 🚀 Instalasi
+## 🚀 Instalasi ⬇️
 1. Pastikan **Flutter** telah terinstall di sistem Anda.
 2. Clone repository ini:
    ```sh
