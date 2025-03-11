@@ -16,7 +16,7 @@ MobileDevs-1/
 1. Pastikan **Flutter** telah terinstall di sistem Anda.
 2. Clone repository ini:
    ```sh
-   git clone https://github.com/USERNAME/MobileDevs-1.git
+   git clone https://github.com/Platotel3s/MobileDevs-1.git
    ```
 3. Masuk ke direktori proyek:
    ```sh
