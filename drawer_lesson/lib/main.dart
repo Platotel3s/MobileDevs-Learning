@@ -21,8 +21,9 @@ class HalamanDrawer extends StatelessWidget {
               ),
         ),
         title: Center(child: Text("E-Raport Daaruttaqwa")),
-        actions: [Icon(Icons.search)],
+        actions: [Icon(Icons.book)],
       ),
+      
       drawer: 
       Container( //Container disini untuk mengatur lebar pop menu list ketika di klik
         width: 150.0,
@@ -31,17 +32,6 @@ class HalamanDrawer extends StatelessWidget {
         child: ListView(
           padding: EdgeInsets.zero,
           children: [
-            DrawerHeader(
-              decoration: BoxDecoration(color: Colors.green),
-              padding: EdgeInsets.zero,
-              child: Center(
-                child: Text(
-                "Bar Menu",
-                style: TextStyle(color: Colors.white, fontSize: 20.0),
-                
-              ),
-              ),
-            ),
             ListTile(
               leading: Icon(Icons.home),
               title: Text("Home / Beranda",style: TextStyle(fontSize: 12.0),),
@@ -52,6 +42,13 @@ class HalamanDrawer extends StatelessWidget {
             ListTile(
               leading: Icon(Icons.settings),
               title: Text("Pengaturan",style: TextStyle(fontSize: 12.0),),
+              onTap: () {
+                Navigator.pop(context);
+              },
+            ),
+            ListTile(
+              leading: Icon(Icons.logout,color: Colors.red,),
+              title: Text("Keluar",style: TextStyle(fontSize: 12.0,color: Colors.red),),
               onTap: () {
                 Navigator.pop(context);
               },
