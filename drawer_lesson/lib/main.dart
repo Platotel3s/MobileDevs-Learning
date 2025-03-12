@@ -24,7 +24,7 @@ class HalamanDrawer extends StatelessWidget {
         actions: [Icon(Icons.search)],
       ),
       drawer: 
-      Container(
+      Container( //Container disini untuk mengatur lebar pop menu list ketika di klik
         width: 150.0,
         child: 
         Drawer(
@@ -33,10 +33,12 @@ class HalamanDrawer extends StatelessWidget {
           children: [
             DrawerHeader(
               decoration: BoxDecoration(color: Colors.green),
+              padding: EdgeInsets.zero,
               child: Center(
                 child: Text(
                 "Bar Menu",
                 style: TextStyle(color: Colors.white, fontSize: 20.0),
+                
               ),
               ),
             ),
