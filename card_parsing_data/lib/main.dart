@@ -29,11 +29,6 @@ class HalSatu extends StatelessWidget {
 }
 
 class CardSaya extends StatelessWidget {
-  CardSaya({required this.icon,required this.teks,required this.warnaIcon});
-
-  final IconData icon;
-  final String teks;
-  final Color warnaIcon;
 
   @override
   Widget build(BuildContext context) {
@@ -59,6 +54,10 @@ class CardSaya extends StatelessWidget {
             ),
     );
   }
+
+  final IconData icon;
+  final String teks;
+  final Color warnaIcon;
+
+  const CardSaya({super.key, required this.icon,required this.teks,required this.warnaIcon});
 }
-
-
