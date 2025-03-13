@@ -32,7 +32,11 @@ MobileDevs-1/
    ```
 
 ## 📂 Folder & File Penting
-- **lib/** → Berisi kode utama aplikasi Flutter.
+- **lib/** → Berisi kode utama aplikasi Flutter file main.dart.
+- ```
+    ├──lib/
+       ├── main.dart 
+- ```
 - **pubspec.yaml** → Konfigurasi dependencies proyek.
 - **test/** → Folder untuk pengujian aplikasi.
 
