@@ -8,6 +8,35 @@ Aplikasi Flutter sederhana yang menampilkan **Card** dengan ikon dan teks menggu
 - **Parsing Data** untuk menghindari pengulangan kode
 - **Menggunakan Widget Stateless** untuk membangun tampilan yang efisien
 
+## 🔍 Konsep Parsing
+
+📝 Parsing adalah metode meringkas kode program yang berulang-ulang tanpa mengurangi nilai output tampilan, menggunakan teknik inheritance dan templating.
+
+## 🎯 Keuntungan Parsing:
+
+    ✔️ Memudahkan pemeliharaan kode 🛠️
+    ✔️ Mengurangi duplikasi kode 📉
+    ✔️ Meningkatkan keterbacaan kode 👀
+
+## 🏗️ Contoh Parsing dalam Kode Ini
+
+    📌 Baris 21-23: Objek CardSaya digunakan dalam HalSatu(), sehingga kode tidak perlu menuliskan ulang setiap kartu secara manual.
+    📌 Template CardSaya (baris 33-60): Kelas ini didefinisikan sebagai komponen yang dapat digunakan ulang untuk menampilkan ikon dan teks.
+    📌 Fungsi dalam CardSaya (baris 41): Mengembalikan widget Icon dan Text.
+
+## 📦 Properti Widget:
+
+    🔹 Icon: Jenis ikon yang ditampilkan 🎨
+    🔹 warnaIcon: Warna ikon 🎨
+    🔹 teks: Teks yang ditampilkan 📝
+
+## 🏗️ Penjelasan Konstruktor & Properti
+
+    🔹 const: Digunakan pada konstruktor CardSaya untuk menetapkan nilai properti yang tidak berubah. ⚙️
+    🔹 super.key: Membantu merender UI agar animasi lebih optimal. 🚀
+    🔹 final: Properti icon, teks, dan warnaIcon bersifat final, yang berarti nilainya hanya bisa diinisialisasi sekali dan tidak bisa diubah setelah itu, tetapi masih bisa diinisialisasi saat runtime. 🔒 
+
+
 ## 🏗️ Struktur Kode
 
 ### **1. Fungsi Utama (`main`)**
