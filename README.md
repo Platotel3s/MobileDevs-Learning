@@ -2,6 +2,10 @@
 
 MobileDevs-1 adalah repository untuk menyimpan hasil pembelajaran dan pengembangan aplikasi mobile menggunakan Flutter. Repository ini akan menjadi tempat saya belajar flutter 
 
+### 📸 Spesifikasi tools 
+
+<img src="https://github.com/user-attachments/assets/f21604b9-dbe6-46dc-aced-e76b14cce122" style="heigth:20cm;width:25cm" />
+
 ## 📌 Struktur Proyek 📁
 ```
 MobileDevs-1/
@@ -36,7 +40,7 @@ MobileDevs-1/
 - ```
     ├──lib/
        ├── main.dart 
-- ```
+  ```
 - **pubspec.yaml** → Konfigurasi dependencies proyek.
 - **test/** → Folder untuk pengujian aplikasi.
 
