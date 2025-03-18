@@ -306,3 +306,10 @@ class _LoginPageState extends State<LoginPage> {
     );
   }
 }
+class SignUpPage extends StatelessWidget{
+  @override
+  Widget build(BuildContext context) {
+    // TODO: implement build
+    throw UnimplementedError();
+  }
+}
