@@ -10,14 +10,16 @@ class Login extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: Container(
-        child: Column(
-          children: [
-            Center(
-              
-            )
-          ],
-        ),
+      backgroundColor: const Color.fromARGB(255, 240, 240, 240),
+      appBar: AppBar(
+        backgroundColor: const Color.fromARGB(255, 34, 119, 37),
+        title: Text("Login page"),
+      ),
+      body: Column(
+        mainAxisAlignment: MainAxisAlignment.center,
+        children: [
+          Text("Email / username : "),
+        ],
       ),
     );
   }
