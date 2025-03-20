@@ -57,7 +57,7 @@ class _MuseumMuhammadiyahState extends State<MuseumMuhammadiyah>
             TabBarView(
               controller: controller,
               children: <Widget>[
-                adart.AnggaranDasarPage(),
+                adart.Adart(),
                 dahlan.Dahlan(),
               ]
             ),
