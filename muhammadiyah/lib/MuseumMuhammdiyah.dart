@@ -1,10 +1,7 @@
 import 'package:flutter/material.dart';
 import 'pages/adart.dart' as adart;
 import 'pages/Dahlan.dart' as dahlan;
-
-void main() {
-  runApp(MaterialApp(title: "Museum Muhammadiyah", home: MuseumMuhammadiyah()));
-}
+import 'pages/exp.dart' as exp;
 
 class MuseumMuhammadiyah extends StatefulWidget {
   const MuseumMuhammadiyah({super.key});
@@ -19,7 +16,7 @@ class _MuseumMuhammadiyahState extends State<MuseumMuhammadiyah>
 
   @override
   void initState() {
-    controller = TabController(length: 2, vsync: this);
+    controller = TabController(length: 3, vsync: this);
     super.initState();
   }
 
@@ -41,6 +38,7 @@ class _MuseumMuhammadiyahState extends State<MuseumMuhammadiyah>
         bottom: TabBar(tabs: <Widget>[
           Tab(icon: Icon(Icons.rule,color: Colors.black,size: 20.0,),),
           Tab(icon: Icon(Icons.person,color: Colors.black,size: 20.0,),),
+          Tab(icon: Icon(Icons.settings,color: Colors.black,size: 20.0,),),
         ],controller: controller,),
       ),
       body: 
@@ -59,6 +57,7 @@ class _MuseumMuhammadiyahState extends State<MuseumMuhammadiyah>
               children: <Widget>[
                 adart.Adart(),
                 dahlan.Dahlan(),
+                exp.Exp(),
               ]
             ),
             Center(
@@ -67,7 +66,6 @@ class _MuseumMuhammadiyahState extends State<MuseumMuhammadiyah>
                 child: Image.asset("img/md2.png", fit: BoxFit.contain),
               ),
             ),
-
           ],
         ),
       ),
