@@ -18,7 +18,7 @@ class MainHome extends StatelessWidget {
       body: Container(
         decoration: BoxDecoration(
           gradient: LinearGradient(
-            colors: [Color(0xFF5DE0E6), Color(0xFF004AAD)], // Warna lebih jelas
+            colors: [Color(0xFF5DE0E6), Color(0xFF004AAD)],
             begin: Alignment.centerLeft,
             end: Alignment.centerRight,
           ),
